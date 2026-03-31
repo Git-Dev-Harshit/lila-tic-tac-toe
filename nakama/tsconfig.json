@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES5",
+    "module": "commonjs",
+    "lib": ["ES2015", "ES2016", "ES2017"],
+    "strict": false,
+    "noImplicitAny": false,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "outDir": "./build",
+    "typeRoots": ["./types"]
+  },
+  "include": [
+    "types/**/*.d.ts",
+    "modules/**/*.ts"
+  ],
+  "exclude": ["node_modules", "build"]
+}

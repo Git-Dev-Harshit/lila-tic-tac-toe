@@ -1,0 +1,11 @@
+{
+  "name": "nakama-tictactoe",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "check": "npx tsc --project tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
